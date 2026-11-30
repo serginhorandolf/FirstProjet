@@ -1,0 +1,229 @@
+/* ==============================
+   SECTION HERO
+================================= */
+
+.hero-section {
+    background: linear-gradient(
+        135deg,
+        #f8f9fa 0%,
+        #eaf2ff 100%
+    );
+
+overflow: hidden;
+}
+
+/* Petit texte au-dessus du titre */
+.hero-subtitle {
+    color: #0d6efd;
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 1rem;
+}
+
+/* Titre principal */
+.hero-title {
+    color: #212529;
+    font-size: clamp(2.5rem, 5vw, 4.5rem);
+    font-weight: 800;
+    line-height: 1.1;
+    margin-bottom: 1.5rem;
+}
+
+/* Partie colorée du titre */
+.hero-title span {
+    color: #0d6efd;
+}
+
+/* Description */
+.hero-description {
+    color: #6c757d;
+    font-size: 1.1rem;
+    line-height: 1.8;
+    margin-bottom: 2rem;
+    max-width: 550px;
+}
+
+/* Espacement des boutons */
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+}
+
+/* Zone d'illustration */
+.hero-illustration {
+    position: relative;
+    width: 100%;
+    max-width: 360px;
+    aspect-ratio: 1;
+    margin: 0 auto;
+}
+
+/* Cercle principal */
+.main-circle {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+
+display: flex;
+    align-items: center;
+    justify-content: center;
+
+width: 220px;
+    height: 220px;
+
+background-color: #0d6efd;
+    border: 12px solid #ffffff;
+    border-radius: 50%;
+    box-shadow: 0 20px 50px rgba(13, 110, 253, 0.3);
+
+color: #ffffff;
+    font-size: 4rem;
+    font-weight: 700;
+
+transform: translate(-50%, -50%);
+}
+
+/* Cartes HTML, CSS et JavaScript */
+.illustration-card {
+    position: absolute;
+
+display: flex;
+    align-items: center;
+    justify-content: center;
+
+width: 100px;
+    height: 70px;
+
+border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+
+color: #ffffff;
+    font-size: 1.1rem;
+    font-weight: 700;
+}
+
+/* Carte HTML */
+.card-one {
+    top: 20px;
+    left: 10px;
+    background-color: #e34f26;
+    transform: rotate(-12deg);
+}
+
+/* Carte CSS */
+.card-two {
+    top: 20px;
+    right: 10px;
+    background-color: #1572b6;
+    transform: rotate(12deg);
+}
+
+/* Carte JavaScript */
+.card-three {
+    right: 25px;
+    bottom: 20px;
+    background-color: #f7df1e;
+    color: #212529;
+    transform: rotate(-10deg);
+}
+
+/* SECTION SERVICES */
+.services-section {
+    background-color: #ffffff;
+}
+
+.services-subtitle {
+    color: #0d6efd;
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 0.75rem;
+}
+
+.services-title {
+    color: #212529;
+    font-size: clamp(2rem, 4vw, 3rem);
+    font-weight: 800;
+    margin-bottom: 1rem;
+}
+
+.services-intro {
+    color: #6c757d;
+    font-size: 1.1rem;
+    line-height: 1.7;
+    margin: 0 auto;
+    max-width: 650px;
+}
+
+.service-card {
+    background-color: #ffffff;
+    border: 1px solid #e9ecef;
+    border-radius: 1rem;
+    padding: 2rem;
+}
+
+.service-icon {
+    align-items: center;
+    background-color: #eaf2ff;
+    border-radius: 0.75rem;
+    color: #0d6efd;
+    display: inline-flex;
+    font-size: 0.8rem;
+    font-weight: 800;
+    height: 3.5rem;
+    justify-content: center;
+    letter-spacing: 0.04em;
+    margin-bottom: 1.5rem;
+    width: 3.5rem;
+}
+
+.service-card h3 {
+    color: #212529;
+    font-size: 1.25rem;
+    font-weight: 700;
+    margin-bottom: 0.75rem;
+}
+
+.service-card p {
+    color: #6c757d;
+    line-height: 1.7;
+    margin-bottom: 0;
+}
+
+@media (max-width: 991.98px) {
+    .hero-buttons {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .hero-title {
+        font-size: clamp(1.75rem, 8vw, 2.5rem);
+    }
+
+    .hero-subtitle {
+        letter-spacing: 1px;
+    }
+
+    .hero-description {
+        font-size: 1rem;
+    }
+
+    .hero-illustration {
+        max-width: 320px;
+    }
+
+    .main-circle {
+        width: 190px;
+        height: 190px;
+        font-size: 3.5rem;
+    }
+
+    .illustration-card {
+        width: 88px;
+        height: 62px;
+        font-size: 1rem;
+    }
+}

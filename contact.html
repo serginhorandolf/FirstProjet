@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contactez NOVA Studio pour discuter de votre projet digital.">
+    <link rel="stylesheet" href="./bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/style.css">
+    <title>Contact | NOVA Studio</title>
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg bg-white border-bottom" aria-label="Navigation principale">
+            <div class="container">
+                <a class="navbar-brand fw-bold fs-4" href="index.html#accueil">NOVA Studio</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Ouvrir le menu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="mainNavbar">
+                    <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html#accueil">Accueil</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html#services">Services</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="btn btn-primary ms-lg-2" href="contact.html" aria-current="page">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="contact-section py-5">
+        <div class="container py-lg-4">
+            <div class="row justify-content-center g-4 g-lg-5">
+                <div class="col-lg-5">
+                    <p class="services-subtitle">PARLONS DE VOTRE PROJET</p>
+                    <h1 class="services-title">Contactez-nous</h1>
+                    <p class="services-intro text-start">
+                        Vous avez une idée, une question ou un projet à concrétiser ?
+                        Décrivez-nous votre besoin et nous pourrons en discuter.
+                    </p>
+                    <a class="d-inline-block mt-4" href="index.html#services">
+                        Découvrir nos services
+                    </a>
+                </div>
+
+                <div class="col-lg-7">
+                    <div class="card border-0 shadow-sm rounded-4">
+                        <div class="card-body p-4 p-md-5">
+                            <form action="mailto:serginhorandolf@gmail.com" method="post" enctype="text/plain">
+                                <div class="mb-3">
+                                    <label for="name" class="form-label">Votre nom</label>
+                                    <input type="text" class="form-control" id="name" name="Nom" autocomplete="name" required>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label for="email" class="form-label">Votre adresse e-mail</label>
+                                    <input type="email" class="form-control" id="email" name="Email" autocomplete="email" required>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label for="subject" class="form-label">Sujet</label>
+                                    <input type="text" class="form-control" id="subject" name="Sujet" required>
+                                </div>
+
+                                <div class="mb-4">
+                                    <label for="message" class="form-label">Votre message</label>
+                                    <textarea class="form-control" id="message" name="Message" rows="5" required></textarea>
+                                </div>
+
+                                <button type="submit" class="btn btn-primary btn-lg">
+                                    Envoyer le message
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+                    <p class="small text-muted mt-3 mb-0">
+                        L’envoi ouvre l’application e-mail configurée sur votre appareil.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-dark text-white py-4">
+        <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-3">
+            <p class="mb-0">&copy; NOVA Studio — Tous droits réservés.</p>
+            <nav class="d-flex gap-3" aria-label="Navigation de pied de page">
+                <a class="link-light" href="index.html#accueil">Accueil</a>
+                <a class="link-light" href="index.html#services">Services</a>
+                <a class="link-light" href="contact.html" aria-current="page">Contact</a>
+            </nav>
+        </div>
+    </footer>
+
+    <script src="./bootstrap/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
